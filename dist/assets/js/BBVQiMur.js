@@ -1,0 +1,1 @@
+import{ad as s,as as n,at as l}from"./BkqcSYeY.js";const u=e=>{const r=Array.isArray(e)&&e.length?e.filter(({title:t})=>typeof t=="string").map(({_content_type_uid:t,title:a,url:i})=>({title:a,url:s({_content_type_uid:t,url:i})})):[];return Array.isArray(r)&&r.length>0&&n([l({itemListElement:r.map(t=>({title:t.title,name:t.title,item:t.url}))})]),r};export{u};

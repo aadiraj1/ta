@@ -1,0 +1,108 @@
+{
+  "products": [
+    {
+      "route": "/shop/xpel-dual-wash-bucket-system",
+      "name": "TAKAMASU Dual Wash Bucket System",
+      "price": "$169.95",
+      "image": "/assets/images/BC_R1045_00_io_transform_extend_width_2000_height_1600_background_FFFFFF00__7581.bin"
+    },
+    {
+      "route": "/shop/xpel-wash-kit",
+      "name": "TAKAMASU Wash Kit",
+      "price": "$99.95",
+      "image": "/assets/images/HOL26C_12737_R1195-PARENT_12737_holiday2026__54835.1796053861.386.513.png"
+    },
+    {
+      "route": "/shop/xpel-branded-wheel-cover-4-pack",
+      "name": "TAKAMASU Branded Wheel Cover (4-Pack)",
+      "price": "$93.55",
+      "image": "/assets/images/HOL26C_12624_M1071_12624_holiday2026__77181.1796053903.386.513.png"
+    },
+    {
+      "route": "/shop/xpel-big-foam-premium-foam-cannon",
+      "name": "TAKAMASU Big Foam Premium Foam Cannon",
+      "price": "$69.95",
+      "image": "/assets/images/HOL26C_12736_R1079_12736_holiday2026__88344.1796053888.386.513.png"
+    },
+    {
+      "route": "/shop/xpel-big-foam-compact-sprayer-for-pressure-washer",
+      "name": "TAKAMASU Big Foam Compact Sprayer for Pressure Washer",
+      "price": "$54.95",
+      "image": "/assets/images/HOL26C_12749_R1080_12749_holiday2026__53165.1796053897.386.513.png"
+    },
+    {
+      "route": "/shop/autoscrub-pads-mitts",
+      "name": "Autoscrub Pads/Mitts",
+      "price": "$45.69",
+      "image": "/assets/images/HOL26C_12558_AS-PARENT_12558_holiday2026__71839.1796053914.386.513.png"
+    },
+    {
+      "route": "/shop/xpel-window-film-cleaner-customer-care-kit",
+      "name": "TAKAMASU Window Film Cleaner Care Kit",
+      "price": "$39.95",
+      "image": "/assets/images/HOL26C_12727_R1026_12727_holiday2026__67294.1796053877.386.513.png"
+    },
+    {
+      "route": "/shop/xpel-care-chemicals-travel-bag",
+      "name": "TAKAMASU Care Chemicals Travel Bag",
+      "price": "$39.95",
+      "image": "/assets/images/HOL26C_13052_M1293_13052_holiday2026__86703.1796053912.386.513.jpg"
+    },
+    {
+      "route": "/shop/xpel-detail-spray-customer-care-kit",
+      "name": "TAKAMASU Detail Spray Care Kit",
+      "price": "$39.95",
+      "image": "/assets/images/HOL26C_12786_R1392_12786_holiday2026__24447.1796053895.386.513.png"
+    },
+    {
+      "route": "/shop/xpel-3-pack-ceramic-coating-care-kit",
+      "name": "TAKAMASU 3-Pack Ceramic Coating Care Kit",
+      "price": "$31.95",
+      "image": "/assets/images/HOL26D_12639_labelfix__18991.1796158569.386.513.jpg"
+    },
+    {
+      "route": "/shop/xpel-3-pack-windshield-protection-film-care-kit",
+      "name": "TAKAMASU 3-Pack Windshield Protection Film Care Kit",
+      "price": "$31.95",
+      "image": "/assets/images/HOL26D_12652_labelfix__91698.1796158567.386.513.jpg"
+    },
+    {
+      "route": "/shop/xpel-3-pack-interior-care-kit",
+      "name": "TAKAMASU 3-Pack Interior Care Kit",
+      "price": "$31.95",
+      "image": "/assets/images/HOL26C_12667_M1508_12667_holiday2026__66753.1796053884.386.513.jpg"
+    }
+  ],
+  "sampleImages": [
+    "/assets/images/webimage-FUSION-PLUS-Aircraft-Installation-Launch-Feature-Video.jpg",
+    "/assets/images/webimage-In-The-Know-Anytime-Benefits-of-Automotive-Window-Film.jpg",
+    "/assets/images/webimage-Tesla-Cybertruck-Ads.jpg",
+    "/assets/images/webimage-2022-Ford-Raptor-Tint-Rock-Landscape-4k.jpg",
+    "/assets/images/webimage-2023-Ford-Bronco-Wildtrak-XR-Pls-Tint-Reel-1080.jpg",
+    "/assets/images/webimage-Rivian-Tint-Las-Vegas-Install-Video-1080.jpg",
+    "/assets/images/webimage-Invisiframe.jpg",
+    "/assets/images/webimage-marine-coating-landscape.jpg",
+    "/assets/images/webimage-XPEL-Marine-Surface-Protection-Film-Reel.jpg",
+    "/assets/images/webimage-MARINE-PPF-Hull-Installation.jpg",
+    "/assets/images/webimage-XPEL-Marine-Nortech-Reel-1.jpg",
+    "/assets/images/webimage-2024-BMW-X2-STEALTH-PPF-PRIME-XR-PLUS-Window-Tint-Rebelle-Rally-Promo-V.bin",
+    "/assets/images/webimage-BMW-2024-M4-Black-Stealth.jpg",
+    "/assets/images/webimage-In-The-Know-Difference-between-PPF-and-Vinyl.jpg",
+    "/assets/images/webimage-In-The-Know-PPF-Pitch.jpg",
+    "/assets/images/webimage-Rivian-Stealth-Launch-mp4.jpg",
+    "/assets/images/webimage-In-The-Know-Areas-of-Protection.jpg",
+    "/assets/images/webimage-Porsche-718-Boxster-GTS-2018.jpg",
+    "/assets/images/BC_R1045_00_io_transform_extend_width_2000_height_1600_background_FFFFFF00__7581.bin",
+    "/assets/images/HOL26C_12737_R1195-PARENT_12737_holiday2026__54835.1796053861.386.513.png",
+    "/assets/images/HOL26C_12624_M1071_12624_holiday2026__77181.1796053903.386.513.png",
+    "/assets/images/HOL26C_12736_R1079_12736_holiday2026__88344.1796053888.386.513.png",
+    "/assets/images/HOL26C_12749_R1080_12749_holiday2026__53165.1796053897.386.513.png",
+    "/assets/images/HOL26C_12558_AS-PARENT_12558_holiday2026__71839.1796053914.386.513.png",
+    "/assets/images/HOL26C_12727_R1026_12727_holiday2026__67294.1796053877.386.513.png",
+    "/assets/images/HOL26C_13052_M1293_13052_holiday2026__86703.1796053912.386.513.jpg",
+    "/assets/images/HOL26C_12786_R1392_12786_holiday2026__24447.1796053895.386.513.png",
+    "/assets/images/HOL26D_12639_labelfix__18991.1796158569.386.513.jpg",
+    "/assets/images/HOL26D_12652_labelfix__91698.1796158567.386.513.jpg",
+    "/assets/images/HOL26C_12667_M1508_12667_holiday2026__66753.1796053884.386.513.jpg"
+  ]
+}

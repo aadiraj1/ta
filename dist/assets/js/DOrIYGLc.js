@@ -1,0 +1,1 @@
+const i=s=>s.map(t=>{const n=t,r="$"in n&&typeof n.$=="object"&&n.$!==null?n.$:{};let p=t;for(const o in t){if(o==="$"||o.startsWith("$"))continue;const c=t[o];if(!c||typeof c!="object")continue;const e=c,$=typeof e.$=="object"&&e.$!==null?e.$:{};p={...e,_type:o,$:{...r,...$}}}return p});export{i as p};

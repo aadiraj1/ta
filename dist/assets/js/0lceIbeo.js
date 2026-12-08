@@ -1,0 +1,1 @@
+import{i as c,bG as u,bS as l,d as f,aE as e,bT as S}from"./BkqcSYeY.js";function p(o,a){const r=c(),t=()=>{const i=e(o);return i!=null&&i!==!1?!0:e(a)};if(t())return;let s=!1;const n=setTimeout(()=>{!s&&!t()&&u()},r?l:0);f(()=>[e(o),e(a)],()=>{t()&&(s=!0,clearTimeout(n))}),S(()=>{s=!0,clearTimeout(n)})}export{p as u};

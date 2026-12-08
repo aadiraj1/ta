@@ -1,0 +1,1 @@
+import{bi as n,bP as o,a8 as r,i as v,aE as c,l as u,bQ as l,bR as b}from"./BkqcSYeY.js";function P(i){const s=n().public.contentstack,t=o(s);return r(()=>{if(!t||!v())return!1;const a=c(i),e=u();return l(e,a,{hash:e.live_preview||e.hash||b()})})}export{P as u};

@@ -1,0 +1,74 @@
+{
+  "studios": [
+    {
+      "studioCode": "TKM-ST-001",
+      "studioName": "Tokyo Apex Detailing Studio",
+      "username": "tokyo-apex",
+      "password": "Tokyo@2026",
+      "location": "Tokyo, Japan"
+    },
+    {
+      "studioCode": "TKM-ST-002",
+      "studioName": "Shibuya Gloss Lab",
+      "username": "shibuya-gloss",
+      "password": "Shibuya@2026",
+      "location": "Tokyo, Japan"
+    },
+    {
+      "studioCode": "TKM-ST-003",
+      "studioName": "Osaka Precision Wrap Studio",
+      "username": "osaka-precision",
+      "password": "Osaka@2026",
+      "location": "Osaka, Japan"
+    },
+    {
+      "studioCode": "TKM-ST-004",
+      "studioName": "Kyoto Shield Detailing",
+      "username": "kyoto-shield",
+      "password": "Kyoto@2026",
+      "location": "Kyoto, Japan"
+    },
+    {
+      "studioCode": "TKM-ST-005",
+      "studioName": "Yokohama Pro PPF Center",
+      "username": "yokohama-pro",
+      "password": "Yokohama@2026",
+      "location": "Yokohama, Japan"
+    },
+    {
+      "studioCode": "TKM-ST-006",
+      "studioName": "Nagoya Craft Auto Spa",
+      "username": "nagoya-craft",
+      "password": "Nagoya@2026",
+      "location": "Nagoya, Japan"
+    },
+    {
+      "studioCode": "TKM-ST-007",
+      "studioName": "Dubai Obsidian Detailing Studio",
+      "username": "dubai-obsidian",
+      "password": "Dubai@2026",
+      "location": "Dubai, UAE"
+    },
+    {
+      "studioCode": "TKM-ST-008",
+      "studioName": "Singapore Mirror Finish Garage",
+      "username": "sg-mirror",
+      "password": "Singapore@2026",
+      "location": "Singapore"
+    },
+    {
+      "studioCode": "TKM-ST-009",
+      "studioName": "London Heritage PPF Studio",
+      "username": "london-heritage",
+      "password": "London@2026",
+      "location": "London, UK"
+    },
+    {
+      "studioCode": "TKM-ST-010",
+      "studioName": "TAKAMASU Flagship Studio",
+      "username": "takamasu-studio",
+      "password": "Takamasu@2026",
+      "location": "Tokyo, Japan"
+    }
+  ]
+}

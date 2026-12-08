@@ -1,0 +1,484 @@
+[
+  {
+    "route": "/products/aircraft-ceramic-coating",
+    "slug": "products__aircraft-ceramic-coating",
+    "sourceFile": "products/aircraft-ceramic-coating/index.html",
+    "title": "Aircraft Ceramic Coating – Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "Aircraft Ceramic Coating",
+    "description": "Find an installer for TAKAMASU PPF's Aircraft Ceramic Coating, offering durable protection and a high-gloss finish for your aircraft. Locate an installer near you today.",
+    "category": "Products",
+    "headings": [
+      "Aircraft Ceramic Coating",
+      "Look Fly in the Sky with FUSION PLUS™",
+      "Explore FUSION PLUS Aircraft",
+      "Watch Now: FUSION PLUS Aircraft Install",
+      "FAQs"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/coverage/automotive",
+    "slug": "coverage__automotive",
+    "sourceFile": "coverage/automotive/index.html",
+    "title": "TAKAMASU PPF Automotive Products | Protection, Tint & Care",
+    "shortTitle": "Automotive",
+    "description": "From paint protection to interior protection, tint, car care and self-installation kits, find the TAKAMASU PPF product for every need on your car or truck.",
+    "category": "Coverage",
+    "headings": [
+      "Automotive",
+      "With an Array of Offerings Available, There's TAKAMASU PPF Product for Every Need",
+      "Automotive Protection Film",
+      "Automotive Window Tint",
+      "Automotive Ceramic Coating",
+      "Cleaning & Detailing",
+      "Explore our range of innovative protection products."
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/automotive-ceramic-coating",
+    "slug": "products__automotive-ceramic-coating",
+    "sourceFile": "products/automotive-ceramic-coating/index.html",
+    "title": "TAKAMASU PPF FUSION PLUS™ – Automotive Ceramic Coating Protection",
+    "shortTitle": "Automotive Ceramic Coating",
+    "description": "Protect your vehicle with TAKAMASU PPF FUSION PLUS™ ceramic coating. Enjoy lasting shine and durability—find an installer near you.",
+    "category": "Products",
+    "headings": [
+      "Automotive Ceramic Coating",
+      "Put Water in Your Rearview with FUSION PLUS™",
+      "Explore FUSION PLUS",
+      "Protect More Than Your Paint",
+      "ULTIMATE FUSION™ PPF",
+      "Latest Articles",
+      "Acid Rain, the Invisible Paint Hazard Ruining The Paint Finish On Your Car",
+      "Choosing The Right Ceramic Coating For Your Vehicle With TAKAMASU PPF FUSION PLUS"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/category/automotive-protection-film",
+    "slug": "products__category__automotive-protection-film",
+    "sourceFile": "products/category/automotive-protection-film/index.html",
+    "title": "TAKAMASU PPF Automotive Paint Protection Film – Find an Installer Near You",
+    "shortTitle": "Automotive Protection Film",
+    "description": "Protect your vehicle with TAKAMASU PPF's self-healing paint protection film. Guards against chips, scratches, and road debris. Find an installer near you.",
+    "category": "Product Categories",
+    "headings": [
+      "Automotive Protection Film",
+      "Hit The Road, Without It Hitting Back",
+      "Paint Protection Film",
+      "Interior Protection Film",
+      "Headlight Protection Film",
+      "Windshield Protection Film",
+      "Shop Protection Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/automotive-window-tint",
+    "slug": "products__automotive-window-tint",
+    "sourceFile": "products/automotive-window-tint/index.html",
+    "title": "Automotive Window Film | Window Tint | Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "Automotive Window Tint",
+    "description": "Find an installer for TAKAMASU PPF's Automotive Window Film and tint, offering enhanced privacy and UV protection for your vehicle. Locate an installer today.",
+    "category": "Products",
+    "headings": [
+      "Automotive Window Tint",
+      "PRIME Your Drive with TAKAMASU PPF",
+      "Explore the Product Lineup",
+      "Your Car Just Got Cooler",
+      "Explore Videos",
+      "The Perfect Tint For Your Vehicle. Understanding VLT.",
+      "The UV-Blocking Power Of TAKAMASU PPF Window Tint",
+      "Enhancing Your Ride with Window Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/coverage/bike",
+    "slug": "coverage__bike",
+    "sourceFile": "coverage/bike/index.html",
+    "title": "TAKAMASU PPF Bike Protection – Bike Protection – TAKAMASU PPF",
+    "shortTitle": "Bike",
+    "description": "TAKAMASU PPF offers top-quality bike protection, including PPF and coatings for superior durability and shine.",
+    "category": "Coverage",
+    "headings": [
+      "Bike",
+      "Protection You Can Handle",
+      "Bike Protection Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/bike-protection-film",
+    "slug": "products__bike-protection-film",
+    "sourceFile": "products/bike-protection-film/index.html",
+    "title": "Bike Protection Film – Shop on TAKAMASUPPF.de",
+    "shortTitle": "Bike Protection Film",
+    "description": "Protect your bike with bike protection film by TAKAMASU PPF. Clear, self-healing film for frames, forks, and cranks. Shop Bike PPF online today.",
+    "category": "Products",
+    "headings": [
+      "Bike Protection Film",
+      "Meet Your Bike’s New Best Friend",
+      "Explore Bike Protection Film",
+      "On Frame for Off-Road",
+      "No More DIY Disasters",
+      "FAQs"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/shop/c/care-detailing",
+    "slug": "shop__c__care-detailing",
+    "sourceFile": "shop/c/care-detailing/index.html",
+    "title": "Shop TAKAMASU PPF Products",
+    "shortTitle": "Care & Detailing",
+    "description": "TAKAMASU PPF is your source for the most advanced paint protection film, automotive window tint, architectural flat glass film, anti-microbial film, and more.",
+    "category": "Shop",
+    "headings": [
+      "Care & Detailing",
+      "Filters",
+      "41 Products",
+      "Find an Installer"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/category/ceramic-coating",
+    "slug": "products__category__ceramic-coating",
+    "sourceFile": "products/category/ceramic-coating/index.html",
+    "title": "TAKAMASU PPF FUSION PLUS™ – Ceramic Coating Protection",
+    "shortTitle": "Ceramic Coating",
+    "description": "Discover TAKAMASU PPF's Ceramic Coatings for automotive, marine, and aircraft, providing long-lasting protection and a high-gloss finish. Learn more.",
+    "category": "Product Categories",
+    "headings": [
+      "Ceramic Coating",
+      "Pure Molecular Magic",
+      "Automotive Ceramic Coating",
+      "Marine Ceramic Coating",
+      "Aircraft Ceramic Coating"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/",
+    "slug": "home",
+    "sourceFile": "index.html",
+    "title": "TAKAMASU PPF – Automotive Protection Films & Window Tint Solutions",
+    "shortTitle": "Home — TAKAMASU PPF",
+    "description": "Explore TAKAMASU PPF's advanced paint protection film, window tint, and ceramic coating solutions for vehicles and surfaces.",
+    "category": "Home",
+    "headings": [
+      "Holiday Care Starts Here",
+      "Armor for Your Auto",
+      "Cooler, Outside and In",
+      "Live Fully",
+      "Smooth Sailing",
+      "Full Protection for Work & Play",
+      "Automotive",
+      "Marine"
+    ],
+    "isCloned": true,
+    "priority": "1.0"
+  },
+  {
+    "route": "/coverage/home_and_office",
+    "slug": "coverage__home_and_office",
+    "sourceFile": "coverage/home_and_office/index.html",
+    "title": "Protect Your Space with TAKAMASU PPF Vision Home & Office Window Film",
+    "shortTitle": "Home & Office",
+    "description": "Protect your home or office with TAKAMASU PPF Vision Window Film, offering heat control, UV protection, and privacy. Find an Installer near you.",
+    "category": "Coverage",
+    "headings": [
+      "Home & Office",
+      "Explore a variety of products & offerings to improve any home or living space",
+      "Home & Office Window Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/category/home-and-office-window-film",
+    "slug": "products__category__home-and-office-window-film",
+    "sourceFile": "products/category/home-and-office-window-film/index.html",
+    "title": "TAKAMASU PPF VISION™ – Home & Office Window Film Solutions",
+    "shortTitle": "Home & Office Window Film",
+    "description": "Enhance comfort and privacy with TAKAMASU PPF VISION™ window films for homes and offices. Find an installer near you today.",
+    "category": "Product Categories",
+    "headings": [
+      "Home & Office Window Film",
+      "See Your Spaces in a Whole New Light",
+      "Solar Control Films",
+      "Decorative Films",
+      "Safety & Security Films",
+      "Blog Article",
+      "Celebrating Back-to-Back Glory: TAKAMASU PPF Protects Josef Newgarden’s Indy 500 Victory Pace Car",
+      "Michael Waltrip’s Classic 1980 Camaro Z/28 Protected with High Gloss FUSION PLUS Ceramic Coating"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/coverage/marine",
+    "slug": "coverage__marine",
+    "sourceFile": "coverage/marine/index.html",
+    "title": "TAKAMASU PPF Marine Protection – Find an Installer Near Your",
+    "shortTitle": "Marine",
+    "description": "TAKAMASU PPF provides premium protection for marine surfaces with ceramic coatings and paint protection film",
+    "category": "Coverage",
+    "headings": [
+      "Marine",
+      "Protect Your Investment, Maximize Your Fun",
+      "Marine Protection Film",
+      "Marine Window Film",
+      "Marine Ceramic Coating"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/marine-ceramic-coating",
+    "slug": "products__marine-ceramic-coating",
+    "sourceFile": "products/marine-ceramic-coating/index.html",
+    "title": "TAKAMASU PPF Fusion Plus Marine Ceramic Coating – Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "Marine Ceramic Coating",
+    "description": "Find an installer for TAKAMASU PPF's Marine Ceramic Coating, providing long-lasting protection and a sleek finish for your boat. Locate an installer near you today.",
+    "category": "Products",
+    "headings": [
+      "Marine Ceramic Coating",
+      "Go with Confidence",
+      "Explore Marine Ceramic Coating",
+      "Double Down on Defense",
+      "Latest Articles",
+      "Break the Boat Maintenance Cycle – Welcome to the Marine Protection Revolution!",
+      "3 Reasons Why Your Boat Needs TAKAMASU PPF FUSION PLUS Marine Ceramic Coating",
+      "FUSION PLUS MARINE - The Next Wave of Ceramic Coating Has Arrived"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/marine-protection-film",
+    "slug": "products__marine-protection-film",
+    "sourceFile": "products/marine-protection-film/index.html",
+    "title": "TAKAMASU PPF Marine Protection Film — Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "Marine Protection Film",
+    "description": "Find an installer for TAKAMASU PPF's Marine Protection Film, offering durable protection for boats and watercraft against scratches and environmental damage. Locate an installer today.",
+    "category": "Products",
+    "headings": [
+      "Marine Protection Film",
+      "Protect Your Watercraft",
+      "Explore Marine Protection Film",
+      "Your Boat. Your Color. Your Style.",
+      "Your Boat. Your Color. Your Style.",
+      "Where to Shield Your Ship",
+      "Double Down on Defense",
+      "Explore Videos"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/marine-window-film",
+    "slug": "products__marine-window-film",
+    "sourceFile": "products/marine-window-film/index.html",
+    "title": "TAKAMASU PPF Marine Window Film – Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "Marine Window Film",
+    "description": "Find an installer for TAKAMASU PPF's Marine Window Film, providing UV protection and enhanced privacy for your boat. Locate an installer near you today.",
+    "category": "Products",
+    "headings": [
+      "Marine Window Film",
+      "See the Horizon, Clear as Day",
+      "Explore Marine Window Film",
+      "Throwing Shade",
+      "Sail Without the Stress",
+      "FAQs"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/coverage/motorcycle",
+    "slug": "coverage__motorcycle",
+    "sourceFile": "coverage/motorcycle/index.html",
+    "title": "TAKAMASU PPF Motorcycle Protection | Motorcycle PPF | TAKAMASU PPF",
+    "shortTitle": "Motorcycle",
+    "description": "TAKAMASU PPF offers top-quality motorcycle protection, including PPF and coatings for superior durability and shine.",
+    "category": "Coverage",
+    "headings": [
+      "Motorcycle",
+      "Protection At Every Turn",
+      "Motorcycle Protection Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/motorcycle-protection-film",
+    "slug": "products__motorcycle-protection-film",
+    "sourceFile": "products/motorcycle-protection-film/index.html",
+    "title": "TAKAMASU PPF Motorcycle Protection Film | Find An Installer Today",
+    "shortTitle": "Motorcycle Protection Film",
+    "description": "Keep your motorcycle looking brand new with our durable protection film. Guard against road debris & scuffs. Find a certified TAKAMASU PPF installer today.",
+    "category": "Products",
+    "headings": [
+      "Motorcycle Protection Film",
+      "Daily Rides. Zero Scratches.",
+      "Explore Motorcycle Protection Film",
+      "Trusted at Every Turn: Rahal Ducati Moto Chooses TAKAMASU PPF",
+      "Ride and Shine",
+      "FAQs"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/product-care",
+    "slug": "product-care",
+    "sourceFile": "product-care/index.html",
+    "title": "TAKAMASU PPF Product Care Instructions – TAKAMASU PPF Help Center",
+    "shortTitle": "Product Care",
+    "description": "Learn how to properly care for your TAKAMASU PPF products with expert tips to keep your vehicle protected and looking its best.",
+    "category": "Support & Company",
+    "headings": [
+      "Product Care",
+      "Your Care. Our Commitment.",
+      "Protection Film",
+      "Window Film",
+      "Ceramic Coating",
+      "Shop Aftercare & Detailing",
+      "Shop Car Wash Essentials"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products",
+    "slug": "products",
+    "sourceFile": "products/index.html",
+    "title": "TAKAMASU PPF Products – Paint Protection Film, Ceramic Coatings & More",
+    "shortTitle": "Products",
+    "description": "Explore TAKAMASU PPF's premium products: paint protection film, ceramic coatings, window tint, and more. Protect your vehicle with the best.",
+    "category": "Products",
+    "headings": [
+      "Products",
+      "Have Protection, Will Travel",
+      "Protection Film",
+      "Window Film",
+      "Ceramic Coating",
+      "Cleaning & Detailing",
+      "Stay showroom ready with our collection of top-notch care products."
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/category/protection-film",
+    "slug": "products__category__protection-film",
+    "sourceFile": "products/category/protection-film/index.html",
+    "title": "TAKAMASU PPF Protection Film –  Automotive, Marine & Bike Coverage",
+    "shortTitle": "Protection Film",
+    "description": "Explore TAKAMASU PPF's self-healing protection films for automotive, marine, and bike applications. Durable, invisible, and reliable coverage.",
+    "category": "Product Categories",
+    "headings": [
+      "Protection Film",
+      "This Is Why We Can Have Nice Things",
+      "Automotive Protection Film",
+      "Bike Protection Film",
+      "Marine Protection Film",
+      "Motorcycle Protection Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/stealth",
+    "slug": "products__stealth",
+    "sourceFile": "products/stealth/index.html",
+    "title": "Stealth PPF | Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "STEALTH™",
+    "description": "Find an installer for TAKAMASU PPF's Stealth Paint Protection Film, offering industry-leading protection with a satin finish. Locate an installer near you today.",
+    "category": "Products",
+    "headings": [
+      "STEALTH™",
+      "Smooth As Satin, Tough As Nails",
+      "TAKAMASU PPF STEALTH",
+      "Explore STEALTH",
+      "The Ultimate Endorsement",
+      "Explore Videos",
+      "2024 BMW X2 with STEALTH PPF & PRIME XR+ Window Tint",
+      "From Glossy to Satin"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/innovation",
+    "slug": "innovation",
+    "sourceFile": "innovation/index.html",
+    "title": "Innovation at TAKAMASU PPF | Science Behind Protection",
+    "shortTitle": "The science of protection.",
+    "description": "Explore how TAKAMASU PPF develops and tests protective films, from material research and real-world validation to precision manufacturing and global distribution.",
+    "category": "Support & Company",
+    "headings": [
+      "The science of protection.",
+      "Innovation is in our DNA.",
+      "Material Exploration",
+      "Product Development",
+      "Continuous Improvement",
+      "More than meets the eye.",
+      "Tested for real-world conditions.",
+      "Performance isn't a guess."
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/ultimate-plus",
+    "slug": "products__ultimate-plus",
+    "sourceFile": "products/ultimate-plus/index.html",
+    "title": "Ultimate Plus PPF | Find An TAKAMASU PPF Installer Near You",
+    "shortTitle": "ULTIMATE PLUS™",
+    "description": "Find an installer for TAKAMASU PPF's Ultimate Plus Paint Protection Film. Protect your vehicle with premium PPF—locate an installer near you today.",
+    "category": "Products",
+    "headings": [
+      "ULTIMATE PLUS™",
+      "The Pinnacle Of Protection",
+      "Explore The Product Lineup",
+      "Professional Installation & Global Support",
+      "Industry-Leading Warranty",
+      "Comprehensive Coverage Options",
+      "Matte Made in Heaven",
+      "Explore Videos"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  },
+  {
+    "route": "/products/category/window-film",
+    "slug": "products__category__window-film",
+    "sourceFile": "products/category/window-film/index.html",
+    "title": "TAKAMASU PPF Window Film – Automotive, Marine, Home & Office",
+    "shortTitle": "Window Film",
+    "description": "Explore TAKAMASU PPF's Window Film for automotive, marine, and home & office applications, providing superior protection and privacy. Find an installer near you today.",
+    "category": "Product Categories",
+    "headings": [
+      "Window Film",
+      "Our Window Dressings Are Definitely Formal Wear",
+      "Automotive Window Tint",
+      "Marine Window Film",
+      "Home & Office Window Film"
+    ],
+    "isCloned": true,
+    "priority": "0.8"
+  }
+]

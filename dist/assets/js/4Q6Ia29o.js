@@ -1,0 +1,1 @@
+import{aZ as a}from"./BkqcSYeY.js";const n=r=>{if(Array.isArray(r)&&r.length>0){const t=a({bynderObject:r[0],transforms:[{width:1200,height:630}]});return Array.isArray(t)&&t.length>0?t[0].url:""}return""};export{n as o};

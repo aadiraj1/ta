@@ -1,0 +1,1 @@
+import{X as c,a8 as o}from"./BkqcSYeY.js";const l=()=>{const{locale:s}=c(),e=o(()=>s.value||"en-us"),n=o(()=>["en-au","en-nz"].includes(e.value)),a=o(()=>e.value==="en-us");return{locale:e,isShopLocale:a,isANZ:n}};export{l as u};

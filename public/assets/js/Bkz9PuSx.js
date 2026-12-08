@@ -1,0 +1,1 @@
+const l={sm:760,md:1040,lg:1280,xl:1680},t={sm:.064,default:.0714},e={md:Math.ceil(l.md+l.md*t.sm*2),lg:Math.ceil(l.lg+l.lg*t.default*2),xl:Math.ceil(l.xl+l.xl*t.default*2)},s={widths:l,mediaQueries:e};export{s as c};

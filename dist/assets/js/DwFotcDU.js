@@ -1,0 +1,1 @@
+const e=s=>{switch(s){case"facebook_url":return"/icons/base/facebook.svg";case"youtube_url":return"/icons/base/youtube.svg";case"instagram_url":return"/icons/base/instagram.svg";case"x_url":return"/icons/base/x-twitter.svg";case"linkedin_url":return"/icons/base/linkedin.svg";default:return""}};export{e as _};
