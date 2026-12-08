@@ -1036,8 +1036,13 @@
 
 @media (max-width: 800px) {
   .tk-home-hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 32px;
+  }
+
+  .tk-home-hero-copy,
+  .tk-home-hero-visual {
+    min-width: 0;
   }
 
   .tk-home-hero-visual {

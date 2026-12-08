@@ -284,6 +284,35 @@ body {
 }
 
 @media (max-width: 360px) {
+  .xpel-pro-bar-inner {
+    gap: 4px;
+    padding: 0 8px;
+  }
+
+  .xpel-pro-logo {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .maybah-brand-lockup {
+    min-width: 0;
+    gap: 4px;
+  }
+
+  .maybah-brand-main {
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  .takamasu-logo-mark {
+    width: 28px;
+    height: 28px;
+  }
+
+  .xpel-pro-actions {
+    gap: 3px;
+  }
+
   .xpel-pro-actions > a[href="/login"] {
     display: none;
   }
@@ -2813,5 +2842,24 @@ body {
 
   .tk-checkout-summary {
     position: static;
+  }
+}
+
+#root,
+.xpel-page-shell,
+.xpel-page-shell main {
+  min-width: 0;
+}
+
+#root img,
+#root video,
+#root iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .xpel-pro-mobile-drawer {
+    max-height: calc(100vh - 150px);
+    max-height: calc(100dvh - 150px);
   }
 }
