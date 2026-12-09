@@ -58,9 +58,18 @@ export default function App() {
               path="/checkout"
               element={<CheckoutPage searchOpen={searchOpen} setSearchOpen={setSearchOpen} />}
             />
-            <Route path="/warranty/scan" element={<WarrantyScanPage />} />
-            <Route path="/warranty/check" element={<WarrantyCheckPage />} />
-            <Route path="/installer/register-warranty" element={<InstallerWarrantyPage />} />
+            <Route
+              path="/warranty/scan"
+              element={<WarrantyScanPage searchOpen={searchOpen} setSearchOpen={setSearchOpen} />}
+            />
+            <Route
+              path="/warranty/check"
+              element={<WarrantyCheckPage searchOpen={searchOpen} setSearchOpen={setSearchOpen} />}
+            />
+            <Route
+              path="/installer/register-warranty"
+              element={<InstallerWarrantyPage searchOpen={searchOpen} setSearchOpen={setSearchOpen} />}
+            />
             {allSitemapPages.filter((page) => page.route !== '/global-markets' && page.route !== '/all-pages').map((page) => {
               const shopRedirect = getShopRedirectRoute(page.route);
               return (

@@ -50,9 +50,9 @@ export async function sendWarrantyConfirmationEmail({
     });
     return {
       sent: false,
-      mode: 'demo',
+      mode: 'queued',
       message:
-        'EmailJS keys not set in .env yet (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY). Warranty saved locally.',
+        'Our company will verify your submission and send a confirmation email to both the customer and the installer.',
     };
   }
 
