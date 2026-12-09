@@ -1,0 +1,115 @@
+========================================================================
+TAKAMASU PPF - QR WARRANTY TOKENS (7.5 MIL & 8.5 MIL) & SETUP GUIDE
+========================================================================
+Replace "yourdomain.com" with your actual live domain (e.g. takamasuppf.com).
+
+------------------------------------------------------------------------
+PART 1: 7.5 MIL PPF - UNIQUE QR URLS & TOKENS (Default: 7 Years)
+------------------------------------------------------------------------
+1.  https://yourdomain.com/warranty/scan?token=T75-4K9M-2P7X-8Q3N
+2.  https://yourdomain.com/warranty/scan?token=T75-7R2W-9L5V-3M8P
+3.  https://yourdomain.com/warranty/scan?token=T75-9N4C-6H8J-2K5T
+4.  https://yourdomain.com/warranty/scan?token=T75-2X8Z-5D3F-7G9W
+5.  https://yourdomain.com/warranty/scan?token=T75-6B3V-8M2K-4P9R
+6.  https://yourdomain.com/warranty/scan?token=T75-5T7Y-3N9Q-6L2X
+7.  https://yourdomain.com/warranty/scan?token=T75-8P4M-7C2W-9V5K
+8.  https://yourdomain.com/warranty/scan?token=T75-3J9F-4R6T-2N8M
+9.  https://yourdomain.com/warranty/scan?token=T75-6W2K-8X5P-4M7Q
+10. https://yourdomain.com/warranty/scan?token=T75-9Q5L-3V7N-8K4R
+11. https://yourdomain.com/warranty/scan?token=T75-4M8N-6P2X-9K3V
+12. https://yourdomain.com/warranty/scan?token=T75-7K3Q-5W9L-2R8M
+13. https://yourdomain.com/warranty/scan?token=T75-2P6V-8N4T-7C9X
+14. https://yourdomain.com/warranty/scan?token=T75-9L4R-3M7K-5W2P
+15. https://yourdomain.com/warranty/scan?token=T75-6X9W-2Q5N-8V4J
+16. https://yourdomain.com/warranty/scan?token=T75-3C7M-9K2P-6T8L
+17. https://yourdomain.com/warranty/scan?token=T75-8R2X-4V6W-3N9Q
+18. https://yourdomain.com/warranty/scan?token=T75-5N9K-7L3M-4P6T
+19. https://yourdomain.com/warranty/scan?token=T75-2V4P-6X8Q-9R3W
+20. https://yourdomain.com/warranty/scan?token=T75-7T6L-3N5M-8K2C
+21. https://yourdomain.com/warranty/scan?token=T75-4Q8W-9M2V-6P7N
+22. https://yourdomain.com/warranty/scan?token=T75-9K3X-5T7P-2L4R
+23. https://yourdomain.com/warranty/scan?token=T75-6M5N-8R4K-3W9V
+24. https://yourdomain.com/warranty/scan?token=T75-3P9Q-2L6X-7N8M
+25. https://yourdomain.com/warranty/scan?token=T75-8W4V-6K9T-5M2P
+
+------------------------------------------------------------------------
+PART 2: 8.5 MIL PPF - UNIQUE QR URLS & TOKENS (Default: 10 Years)
+------------------------------------------------------------------------
+1.  https://yourdomain.com/warranty/scan?token=T85-3M8P-7K2W-9N4Q
+2.  https://yourdomain.com/warranty/scan?token=T85-6R9V-4L3X-2P7T
+3.  https://yourdomain.com/warranty/scan?token=T85-8N2C-5H9J-7K4M
+4.  https://yourdomain.com/warranty/scan?token=T85-4X7Z-9D2F-3G8W
+5.  https://yourdomain.com/warranty/scan?token=T85-7B5V-2M8K-6P3R
+6.  https://yourdomain.com/warranty/scan?token=T85-2T9Y-6N4Q-8L5X
+7.  https://yourdomain.com/warranty/scan?token=T85-9P3M-8C7W-4V2K
+8.  https://yourdomain.com/warranty/scan?token=T85-5J4F-3R8T-9N6M
+9.  https://yourdomain.com/warranty/scan?token=T85-7W6K-2X9P-5M3Q
+10. https://yourdomain.com/warranty/scan?token=T85-4Q8L-7V3N-2K9R
+11. https://yourdomain.com/warranty/scan?token=T85-6N3M-8P5X-4K7V
+12. https://yourdomain.com/warranty/scan?token=T85-9K7Q-2W4L-6R3M
+13. https://yourdomain.com/warranty/scan?token=T85-3P5V-7N9T-8C2X
+14. https://yourdomain.com/warranty/scan?token=T85-8L2R-4M6K-9W5P
+15. https://yourdomain.com/warranty/scan?token=T85-5X8W-3Q9N-7V6J
+16. https://yourdomain.com/warranty/scan?token=T85-2C9M-6K4P-5T7L
+17. https://yourdomain.com/warranty/scan?token=T85-7R4X-9V2W-6N8Q
+18. https://yourdomain.com/warranty/scan?token=T85-4N6K-5L8M-3P9T
+19. https://yourdomain.com/warranty/scan?token=T85-9V3P-2X7Q-4R6W
+20. https://yourdomain.com/warranty/scan?token=T85-6T5L-8N4M-7K9C
+21. https://yourdomain.com/warranty/scan?token=T85-3Q7W-6M9V-2P4N
+22. https://yourdomain.com/warranty/scan?token=T85-8K4X-3T2P-9L7R
+23. https://yourdomain.com/warranty/scan?token=T85-5M9N-7R6K-4W3V
+24. https://yourdomain.com/warranty/scan?token=T85-2P7Q-9L3X-6N5M
+25. https://yourdomain.com/warranty/scan?token=T85-7W8V-4K5T-9M6P
+
+(Note: Any code matching T75-XXXX-XXXX-XXXX or T85-XXXX-XXXX-XXXX
+is automatically recognized by the app as 7.5 mil or 8.5 mil PPF.)
+
+------------------------------------------------------------------------
+PART 3: HOW THE EMAIL PROCESS WORKS (EMAILJS - FREE)
+------------------------------------------------------------------------
+1. When an installer logs in at /installer/register-warranty and submits
+   the customer's details + warranty code:
+   - The app locks that warranty code in the database as "registered".
+   - The app immediately calls EmailJS (https://api.emailjs.com) from
+     the browser with the customer's email and warranty details.
+2. EmailJS sends the confirmation email directly to the customer's inbox
+   using your connected Gmail / SMTP service (free tier: 200 emails/mo).
+3. If EmailJS keys are not yet added to .env, the app runs in Demo Mode
+   (saves the warranty and logs the email without failing).
+
+------------------------------------------------------------------------
+PART 4: STEP-BY-STEP TO COMPLETE SETUP
+------------------------------------------------------------------------
+STEP 1: Create Your Free EmailJS Account
+  1. Go to https://www.emailjs.com/ and sign up for a free account.
+  2. In "Email Services", click "Add New Service" -> connect Gmail
+     (or your business email) -> copy the Service ID.
+  3. In "Email Templates", click "Create New Template".
+     - Set "To Email" to: {{to_email}}
+     - Subject: Your Takamasu PPF Warranty Registration ({{warranty_code}})
+     - Body: Include {{customer_name}}, {{warranty_code}}, {{product_name}},
+       {{vehicle_info}}, {{installation_date}}, {{warranty_years}},
+       and {{installer_name}}.
+     - Save and copy the Template ID.
+  4. Go to "Account" -> "API Keys" -> copy your Public Key.
+
+STEP 2: Add EmailJS Keys to Your Project
+  Create or open the .env file in your project root and add:
+    VITE_EMAILJS_SERVICE_ID=your_service_id
+    VITE_EMAILJS_TEMPLATE_ID=your_template_id
+    VITE_EMAILJS_PUBLIC_KEY=your_public_key
+  (If deploying on Vercel, add these same 3 variables in Vercel ->
+   Project Settings -> Environment Variables, then redeploy.)
+
+STEP 3: Generate Your QR Codes
+  1. Replace "yourdomain.com" in Part 1 & Part 2 above with your live URL.
+  2. Paste each URL into any QR code generator (e.g. qr-code-generator.com)
+     and download/print the QR stickers for your 7.5 mil & 8.5 mil boxes.
+
+STEP 4: Test the Full Flow
+  1. Open /warranty/scan?token=T75-4K9M-2P7X-8Q3N -> Copy the code.
+  2. Open /installer/register-warranty -> Log in -> Paste code + fill
+     customer details -> Submit (email is sent automatically).
+  3. Open /warranty/check -> Enter the code -> Click "Verify Warranty"
+     to see the live remaining warranty countdown.
+========================================================================

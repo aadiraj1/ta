@@ -8,6 +8,9 @@ import NotFoundPage from './components/NotFoundPage';
 import TakamasuHomePage from './components/TakamasuHomePage';
 import GlobalMarketsPage from './components/GlobalMarketsPage';
 import CheckoutPage from './components/CheckoutPage';
+import WarrantyScanPage from './components/WarrantyScanPage';
+import WarrantyCheckPage from './components/WarrantyCheckPage';
+import InstallerWarrantyPage from './components/InstallerWarrantyPage';
 import { CartProvider } from './context/CartContext';
 import { StudioAuthProvider } from './context/StudioAuthContext';
 import { getShopRedirectRoute, isRetiredFilmRoute } from './data/takamasuCatalog';
@@ -55,6 +58,9 @@ export default function App() {
               path="/checkout"
               element={<CheckoutPage searchOpen={searchOpen} setSearchOpen={setSearchOpen} />}
             />
+            <Route path="/warranty/scan" element={<WarrantyScanPage />} />
+            <Route path="/warranty/check" element={<WarrantyCheckPage />} />
+            <Route path="/installer/register-warranty" element={<InstallerWarrantyPage />} />
             {allSitemapPages.filter((page) => page.route !== '/global-markets' && page.route !== '/all-pages').map((page) => {
               const shopRedirect = getShopRedirectRoute(page.route);
               return (
