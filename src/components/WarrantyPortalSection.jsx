@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useStudioAuth } from '../context/StudioAuthContext';
 import warrantyData from '../data/warranty.json';
 import { getWarrantyByCode } from '../data/warrantyStore';
@@ -108,10 +109,12 @@ export default function WarrantyPortalSection() {
       if (qrRecord) {
         match = {
           warrantyNumber: qrRecord.code,
+          variantName: qrRecord.productName,
+          ppfVariant: qrRecord.productName,
           productName: qrRecord.productName,
           batchNumber: qrRecord.batchNumber,
           status: qrRecord.status === 'registered' ? 'Registered' : 'Authorized (Unregistered)',
-          warrantyDuration: `${qrRecord.defaultWarrantyYears || 10} Years`,
+          warrantyDuration: `${qrRecord.defaultWarrantyYears || 8} Years`,
           vehicleInfo: qrRecord.registration?.vehicleInfo || 'Not yet installed on any vehicle',
           customerName: qrRecord.registration?.customerName || '—',
           installationDate: qrRecord.registration?.installationDate || '—',

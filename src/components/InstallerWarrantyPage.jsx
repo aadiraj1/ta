@@ -33,7 +33,9 @@ export default function InstallerWarrantyPage({ searchOpen, setSearchOpen }) {
   const [installationDate, setInstallationDate] = useState(
     new Date().toISOString().split('T')[0]
   );
-  const [warrantyYears, setWarrantyYears] = useState('10');
+  const [warrantyYears, setWarrantyYears] = useState(
+    initialCode.toUpperCase().startsWith('T75-') ? '6' : '8'
+  );
 
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
@@ -235,9 +237,9 @@ export default function InstallerWarrantyPage({ searchOpen, setSearchOpen }) {
                         onChange={(e) => setWarrantyYears(e.target.value)}
                         style={styles.input}
                       >
-                        <option value="5">5 Years</option>
-                        <option value="7">7 Years</option>
-                        <option value="10">10 Years</option>
+                        <option value="5">5 Years (Color PPF)</option>
+                        <option value="6">6 Years (7.5 mil PPF)</option>
+                        <option value="8">8 Years (8.5 mil PPF)</option>
                       </select>
                     </Field>
                   </div>

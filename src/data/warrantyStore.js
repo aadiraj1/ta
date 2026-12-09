@@ -97,7 +97,7 @@ export function getWarrantyByCode(rawCode) {
       code,
       productName,
       thickness: is75 ? '7.5 mil' : is85 ? '8.5 mil' : 'Standard',
-      defaultWarrantyYears: is75 ? 7 : 10,
+      defaultWarrantyYears: is75 ? 6 : 8,
       batchNumber: is75 ? 'BATCH-75MIL-2026' : is85 ? 'BATCH-85MIL-2026' : 'BATCH-2026-QR',
       status: 'unregistered',
       createdAt: new Date().toISOString(),
