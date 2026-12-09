@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { useStudioAuth } from '../context/StudioAuthContext';
 import warrantyData from '../data/warranty.json';
+import { getWarrantyByCode } from '../data/warrantyStore';
 
 const WARRANTY_BY_NUMBER = new Map(
   warrantyData.warranties.map((entry) => [entry.warrantyNumber.toUpperCase(), entry])
@@ -101,7 +102,22 @@ export default function WarrantyPortalSection() {
       return;
     }
 
-    const match = WARRANTY_BY_NUMBER.get(cleaned);
+    let match = WARRANTY_BY_NUMBER.get(cleaned);
+    if (!match) {
+      const qrRecord = getWarrantyByCode(cleaned);
+      if (qrRecord) {
+        match = {
+          warrantyNumber: qrRecord.code,
+          productName: qrRecord.productName,
+          batchNumber: qrRecord.batchNumber,
+          status: qrRecord.status === 'registered' ? 'Registered' : 'Authorized (Unregistered)',
+          warrantyDuration: `${qrRecord.defaultWarrantyYears || 10} Years`,
+          vehicleInfo: qrRecord.registration?.vehicleInfo || 'Not yet installed on any vehicle',
+          customerName: qrRecord.registration?.customerName || '—',
+          installationDate: qrRecord.registration?.installationDate || '—',
+        };
+      }
+    }
     if (match) {
       setVerificationState({
         found: true,
