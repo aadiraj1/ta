@@ -2,7 +2,8 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useStudioAuth } from '../context/StudioAuthContext';
 import warrantyData from '../data/warranty.json';
-import { getWarrantyByCode } from '../data/warrantyStore';
+import { getWarrantyByCode, registerWarranty } from '../data/warrantyStore';
+import { sendWarrantyConfirmationEmail } from '../services/emailService';
 
 const WARRANTY_BY_NUMBER = new Map(
   warrantyData.warranties.map((entry) => [entry.warrantyNumber.toUpperCase(), entry])
@@ -92,11 +93,23 @@ export default function WarrantyPortalSection() {
   const { studio, logoutStudio } = useStudioAuth();
   const [warrantyInput, setWarrantyInput] = useState('');
   const [verificationState, setVerificationState] = useState(null);
+  const [customerName, setCustomerName] = useState('');
+  const [customerEmail, setCustomerEmail] = useState('');
+  const [customerPhone, setCustomerPhone] = useState('');
+  const [vehicleInfo, setVehicleInfo] = useState('');
+  const [installationDate, setInstallationDate] = useState(
+    new Date().toISOString().split('T')[0]
+  );
+  const [regSubmitting, setRegSubmitting] = useState(false);
+  const [regError, setRegError] = useState('');
+  const [regSuccess, setRegSuccess] = useState('');
 
   const variantCards = useMemo(() => warrantyData.variants, []);
 
   const handleVerify = (e) => {
     e.preventDefault();
+    setRegError('');
+    setRegSuccess('');
     const cleaned = warrantyInput.trim().toUpperCase();
     if (!cleaned) {
       setVerificationState(null);
@@ -241,6 +254,78 @@ export default function WarrantyPortalSection() {
                 <dd>{verificationState.record.status}</dd>
               </div>
             </dl>
+
+            {verificationState.record.status === 'Registered' ? (
+              <div style={{ marginTop: 16, padding: 14, background: '#ecfdf5', borderRadius: 10, border: '1px solid #a7f3d0', color: '#065f46', fontSize: 14 }}>
+                <strong>✓ Registered / Installed:</strong> {verificationState.record.customerName} — {verificationState.record.vehicleInfo} (Installed: {verificationState.record.installationDate})
+              </div>
+            ) : (
+              <form
+                onSubmit={async (e) => {
+                  e.preventDefault();
+                  setRegError('');
+                  setRegSuccess('');
+                  setRegSubmitting(true);
+                  try {
+                    const years = parseInt(verificationState.record.warrantyDuration, 10) || 8;
+                    const updated = registerWarranty(verificationState.record.warrantyNumber, {
+                      customerName: customerName.trim(),
+                      customerEmail: customerEmail.trim(),
+                      customerPhone: customerPhone.trim(),
+                      vehicleInfo: vehicleInfo.trim(),
+                      installationDate,
+                      warrantyYears: years,
+                      installerName: studio.studioName,
+                      installerId: studio.studioCode,
+                    });
+                    await sendWarrantyConfirmationEmail({
+                      toEmail: customerEmail.trim(),
+                      customerName: customerName.trim(),
+                      warrantyCode: updated.code,
+                      productName: updated.productName,
+                      vehicleInfo: vehicleInfo.trim(),
+                      installationDate,
+                      warrantyYears: years,
+                      installerName: studio.studioName,
+                    });
+                    setVerificationState((prev) => ({
+                      ...prev,
+                      record: {
+                        ...prev.record,
+                        status: 'Registered',
+                        customerName: updated.registration.customerName,
+                        vehicleInfo: updated.registration.vehicleInfo,
+                        installationDate: updated.registration.installationDate,
+                      },
+                    }));
+                    setRegSuccess(
+                      'Successfully submitted! Our company will verify it and send a confirmation email to both the customer and the installer.'
+                    );
+                  } catch (err) {
+                    setRegError(err.message || 'Failed to register warranty.');
+                  } finally {
+                    setRegSubmitting(false);
+                  }
+                }}
+                style={{ marginTop: 20, paddingTop: 18, borderTop: '1px solid #e2e8f0', display: 'grid', gap: 12 }}
+              >
+                <h3 style={{ margin: 0, fontSize: 17 }}>Register Customer &amp; Installation Details</h3>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12 }}>
+                  <input required type="text" placeholder="Customer Full Name *" value={customerName} onChange={(e) => setCustomerName(e.target.value)} className="xpel-light-input" />
+                  <input required type="email" placeholder="Customer Email *" value={customerEmail} onChange={(e) => setCustomerEmail(e.target.value)} className="xpel-light-input" />
+                  <input type="tel" placeholder="Customer Phone" value={customerPhone} onChange={(e) => setCustomerPhone(e.target.value)} className="xpel-light-input" />
+                  <input required type="text" placeholder="Vehicle / Application *" value={vehicleInfo} onChange={(e) => setVehicleInfo(e.target.value)} className="xpel-light-input" />
+                  <input required type="date" value={installationDate} onChange={(e) => setInstallationDate(e.target.value)} className="xpel-light-input" />
+                </div>
+                {regError && <p style={{ margin: 0, color: '#b91c1c', fontSize: 14 }}>{regError}</p>}
+                {regSuccess && <p style={{ margin: 0, color: '#047857', fontSize: 14, fontWeight: 600 }}>{regSuccess}</p>}
+                <div>
+                  <button type="submit" disabled={regSubmitting} className="xpel-btn-primary">
+                    {regSubmitting ? 'Submitting...' : 'Submit Warranty Registration'}
+                  </button>
+                </div>
+              </form>
+            )}
           </div>
         )}
 
