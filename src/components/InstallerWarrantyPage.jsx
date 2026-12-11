@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
-import { registerWarranty } from '../data/warrantyStore';
+import { registerWarrantyAsync } from '../data/warrantyStore';
 import { sendWarrantyConfirmationEmail } from '../services/emailService';
 
 const INSTALLER_SESSION_KEY = 'takamasu_installer_session_v1';
@@ -68,7 +68,7 @@ export default function InstallerWarrantyPage({ searchOpen, setSearchOpen }) {
     setSubmitting(true);
 
     try {
-      const updated = registerWarranty(warrantyCode, {
+      const updated = await registerWarrantyAsync(warrantyCode, {
         customerName: customerName.trim(),
         customerEmail: customerEmail.trim(),
         customerPhone: customerPhone.trim(),

@@ -1,8 +1,8 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
-import { getWarrantyByCode } from '../data/warrantyStore';
+import { getWarrantyByCodeAsync } from '../data/warrantyStore';
 
 export default function WarrantyScanPage({ searchOpen, setSearchOpen }) {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -10,9 +10,20 @@ export default function WarrantyScanPage({ searchOpen, setSearchOpen }) {
   const [manualToken, setManualToken] = useState(tokenFromUrl);
   const [copied, setCopied] = useState(false);
 
-  const warranty = useMemo(() => {
-    if (!tokenFromUrl) return null;
-    return getWarrantyByCode(tokenFromUrl);
+  const [warranty, setWarranty] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    if (!tokenFromUrl) {
+      setWarranty(null);
+      return;
+    }
+    getWarrantyByCodeAsync(tokenFromUrl).then((res) => {
+      if (active) setWarranty(res);
+    });
+    return () => {
+      active = false;
+    };
   }, [tokenFromUrl]);
 
   const handleLookup = (e) => {

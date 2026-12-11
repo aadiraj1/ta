@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useStudioAuth } from '../context/StudioAuthContext';
 import warrantyData from '../data/warranty.json';
-import { getWarrantyByCode, registerWarranty } from '../data/warrantyStore';
+import { getWarrantyByCodeAsync, registerWarrantyAsync } from '../data/warrantyStore';
 import { sendWarrantyConfirmationEmail } from '../services/emailService';
 
 const WARRANTY_BY_NUMBER = new Map(
@@ -106,7 +106,7 @@ export default function WarrantyPortalSection() {
 
   const variantCards = useMemo(() => warrantyData.variants, []);
 
-  const handleVerify = (e) => {
+  const handleVerify = async (e) => {
     e.preventDefault();
     setRegError('');
     setRegSuccess('');
@@ -118,7 +118,7 @@ export default function WarrantyPortalSection() {
 
     let match = WARRANTY_BY_NUMBER.get(cleaned);
     if (!match) {
-      const qrRecord = getWarrantyByCode(cleaned);
+      const qrRecord = await getWarrantyByCodeAsync(cleaned);
       if (qrRecord) {
         match = {
           warrantyNumber: qrRecord.code,
@@ -268,7 +268,7 @@ export default function WarrantyPortalSection() {
                   setRegSubmitting(true);
                   try {
                     const years = parseInt(verificationState.record.warrantyDuration, 10) || 8;
-                    const updated = registerWarranty(verificationState.record.warrantyNumber, {
+                    const updated = await registerWarrantyAsync(verificationState.record.warrantyNumber, {
                       customerName: customerName.trim(),
                       customerEmail: customerEmail.trim(),
                       customerPhone: customerPhone.trim(),

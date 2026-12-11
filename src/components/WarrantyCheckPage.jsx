@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
-import { calculateRemainingWarranty, getWarrantyByCode } from '../data/warrantyStore';
+import { calculateRemainingWarranty, getWarrantyByCodeAsync } from '../data/warrantyStore';
 
 export default function WarrantyCheckPage({ searchOpen, setSearchOpen }) {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -11,9 +11,9 @@ export default function WarrantyCheckPage({ searchOpen, setSearchOpen }) {
   const [result, setResult] = useState(null);
   const [error, setError] = useState('');
 
-  const runLookup = (codeToCheck) => {
+  const runLookup = async (codeToCheck) => {
     setError('');
-    const record = getWarrantyByCode(codeToCheck);
+    const record = await getWarrantyByCodeAsync(codeToCheck);
     if (!record) {
       setResult(null);
       setError('No warranty record found for that code. Please check and try again.');
